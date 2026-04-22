@@ -1,0 +1,13 @@
+Model,Test R2,RMSE
+LightGBM,0.8389,0.2817
+XGBoost,0.8383,0.2822
+Random Forest,0.8359,0.2843
+Gradient Boosting,0.833,0.2868
+CatBoost,0.8162,0.3009
+SVR,0.7687,0.3376
+KNN,0.7682,0.3379
+MLP Neural Net,0.7669,0.3388
+Decision Tree,0.7556,0.347
+Linear Regression,0.6742,0.4006
+Ridge Regression,0.6742,0.4006
+Lasso Regression,0.6204,0.4325

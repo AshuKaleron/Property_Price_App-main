@@ -1,0 +1,13 @@
+Model,CV Mean R2
+XGBoost,0.8462
+LightGBM,0.845
+Gradient Boosting,0.8404
+Random Forest,0.8395
+CatBoost,0.8254
+MLP (Neural Net),0.7782
+KNN,0.7739
+Decision Tree,0.7573
+SVR,0.7106
+Linear Regression,0.6851
+Ridge Regression,0.6851
+Lasso Regression,0.6313
